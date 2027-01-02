@@ -307,15 +307,6 @@
    "neu": null
   },
   {
-   "start": "2026-12-18T20:30",
-   "ende": "2026-12-19T01:00",
-   "titel": "Prednovoletna Milonga La Calesita",
-   "stadt": "Ljubljana",
-   "art": "Milonga",
-   "kennung": "2026-12-18|Prednovoletna Milonga La Calesita|Ljubljana",
-   "neu": null
-  },
-  {
    "start": "2026-12-19T18:00",
    "ende": "2026-12-19T19:00",
    "titel": "Tango Basis I – Einheit 2/4",
@@ -12880,6 +12871,15 @@
    "neu": null
   },
   {
+   "start": "2026-12-18T20:30",
+   "ende": "2026-12-19T01:00",
+   "titel": "Prednovoletna Milonga La Calesita",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2026-12-18|Prednovoletna Milonga La Calesita|Ljubljana",
+   "neu": null
+  },
+  {
    "start": "2027-01-07T19:00",
    "ende": "2027-01-07T20:00",
    "titel": "TANGOBAR Workshop mit Ana & Jorge \"All Levels\"",
@@ -17064,7 +17064,7 @@
      "url": "https://donchev.at/events"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "connydado": {
@@ -18926,7 +18926,7 @@
      "kurs": "2945"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "tangofestival": {
@@ -18947,7 +18947,7 @@
      "url": "https://tangofestival.si/EN"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "festivalito": {
@@ -18968,7 +18968,7 @@
      "url": "https://www.milonguero.si/index.php?page=en"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "milonguita": {
@@ -20714,26 +20714,11 @@
      "url": "https://tangodjalenka.eu/la-milonguita/"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "calesita": {
    "termine": [
-    {
-     "titel": "Prednovoletna Milonga La Calesita",
-     "art": "Milonga",
-     "start": "2026-12-18T20:30",
-     "ende": "2026-12-19T01:00",
-     "ort": "Studio Dancelife",
-     "adresse": "Šmartinska 106, Ljubljana (BTC)",
-     "stadt": "Ljubljana",
-     "kontakt": "",
-     "preis": "15€",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.calesitatango.si/event/milonga-calesita-ljubljana/"
-    },
     {
      "titel": "Milonga La Calesita",
      "art": "Milonga",
@@ -20827,7 +20812,7 @@
      "url": "https://www.calesitatango.si/event/milonga-la-calesita-sobota-22-7-2023/"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "tangosi": {
@@ -21113,7 +21098,7 @@
      "url": "https://tango.si/zacetni-tecaj/"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "vijavaja": {
@@ -21678,7 +21663,7 @@
      "url": "https://www.vija-vaja.org/"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "matango": {
@@ -21699,7 +21684,7 @@
      "url": "https://www.matango.si/"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "pingi": {
@@ -21977,12 +21962,12 @@
      "url": "https://pingi.si/tango-argentino/"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "gutegeschichte": {
    "termine": [],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "tangosur": {
@@ -22488,7 +22473,7 @@
      "url": "https://tango-sur.wixsite.com/tango-sur/events"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "tangograz": {
@@ -26261,7 +26246,7 @@
      "url": "https://tango-graz.at/veranstaltungskalender/"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "tangoslovenija": {
@@ -27422,7 +27407,7 @@
      "url": "https://tangoslovenija.si/"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "wien": {
@@ -27468,7 +27453,7 @@
      "kontakt": "",
      "preis": "20 euro",
      "beschreibung": "",
-     "status": "laut_quelle",
+     "status": "abgesagt",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101355&date=2027-01-02"
     },
@@ -27483,7 +27468,7 @@
      "kontakt": "",
      "preis": "€ 10",
      "beschreibung": "",
-     "status": "laut_quelle",
+     "status": "abgesagt",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101069&date=2027-01-02"
     },
@@ -40343,12 +40328,12 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=98761&date=2027-07-01"
     }
    ],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   },
   "tangokalender": {
    "termine": [],
-   "stand": "2027-01-02T09:28",
+   "stand": "2027-01-02T18:24",
    "fehler": null
   }
  },
